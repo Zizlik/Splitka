@@ -1,0 +1,17 @@
+Splitka
+Copyright 2026 Zizlik
+
+Tento produkt je licencovaný pod Apache License 2.0 (viz soubor LICENSE).
+
+Aplikace je napsaná bez UI frameworku a bez knihoven na grafy či ikony.
+Používá tyto knihovny třetích stran (jejich licence platí pro ně):
+
+  - React a React DOM (MIT) – https://react.dev
+  - Express (MIT) – https://expressjs.com
+  - qrcode (MIT) – https://github.com/soldair/node-qrcode
+  - Vite, TypeScript, Vitest (MIT / Apache-2.0) – jen pro vývoj a build
+
+Externí služby, které aplikace volá za běhu (nejsou její součástí):
+
+  - Mistral AI OCR – https://mistral.ai (volitelné, vyžaduje vlastní API klíč)
+  - Kurzovní lístek České národní banky – https://www.cnb.cz

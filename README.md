@@ -83,8 +83,9 @@ Ověřené hranice, které nejde měnit bez přeměření:
 - Povrch karty je **plochý** (`#ffffff` / `#141d26`) – proti němu je validovaná paleta grafů.
   Gradient na `.card` by validaci zneplatnil.
 - Hero gradient používá jen zastávky s kontrastem ≥ 5,4:1 vůči bílému textu.
-- Avatar má gradient, který **tmavne dolů** – iniciály tak nikdy neklesnou pod kontrast plné barvy
-  člena. Barvy v `MEMBER_COLORS` jsou proto všechny tmavé (min. 4,9:1 na bílou).
+- Avatar je generovaný pastelový obličej (`src/avatar.tsx`) nebo nahraná fotka – uvnitř není
+  žádný text, takže na jeho barvy neplatí kontrastní požadavky. Odznak „TY“ má vlastní tokeny
+  `--badge-bg` / `--badge-ink`, protože `--accent` má na bílý text ve světlém režimu jen 3,7:1.
 - `prefers-reduced-motion` vypíná všechny animace.
 
 ## Spuštění
@@ -171,3 +172,14 @@ vždy přesně odpovídá přepočtené celkové částce.
   vždy znamená, že to je na disku. Adresář `data/` je v `.gitignore`.
 - Když nastavíš `APP_PASSWORD`, kontrola přihlášení běží **před** parsováním těla požadavku a cookie
   dostane `Secure` jen na HTTPS (na holém http v LAN by ji prohlížeč zahodil).
+
+## Licence
+
+[Apache License 2.0](LICENSE) — appku smíš volně používat, upravovat, šířit
+i nasadit komerčně. Podmínkou je zachovat informaci o autorství a licenci
+(soubory `LICENSE` a `NOTICE`) a u upravených souborů uvést, že jsi je změnil.
+
+Apache 2.0 navíc obsahuje výslovné **patentové ujednání** — přispěvatelé ti udělují
+licenci ke svým patentům, které se kódu týkají. To je hlavní rozdíl oproti MIT.
+
+Copyright 2026 Zizlik

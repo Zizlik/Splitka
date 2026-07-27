@@ -4,6 +4,12 @@
   "private": true,
   "type": "module",
   "description": "Mobilní webová aplikace na rozpočítávání útrat z akcí – sken účtenek přes Mistral OCR, QR platby na vyrovnání.",
+  "license": "Apache-2.0",
+  "author": "Zizlik",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zizlik/Splitka.git"
+  },
   "scripts": {
     "dev": "vite",
     "dev:server": "node --watch server/index.mjs",
