@@ -1,0 +1,15 @@
+{
+  "name": "Splitka – rozpočítej akci",
+  "short_name": "Splitka",
+  "description": "Rozpočítávání útrat z akcí – účtenky přes OCR, položky, QR platby na vyrovnání.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0d9488",
+  "lang": "cs",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
